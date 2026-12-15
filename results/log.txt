@@ -1,0 +1,32 @@
+03:32:15 repro {'f1_now': 0.4418667629536017, 'f1_orig': 0.4436406384229326, 'recall_now': 0.6973927909958684, 'recall_orig': 0.6989599658070951} rows 306032
+03:37:03 tomek diag {'rows_before_tomek': 311002, 'synthetic_rows': 127423, 'synthetic_identical_to_a_real_row': 0.3016802304136616, 'synthetic_in_duplicate_group': 0.4696561845192783, 'rows_in_mixed_class_identical_groups': 7749, 'rows_whose_nearest_neighbour_is_at_distance_0': 37256, 'tomek_links': 2485, 'tomek_links_at_distance_0': 0, 'rows_removed_by_tomek': 4970}
+03:47:47 NC {'rows': 297464, 'counts': [148732, 148732], 'share_rows_any_fractional': 0.3810208966463169, 'share_cells_fractional_nominal': 0.0, 'share_cells_fractional_continuous': 0.22011627177294282, 'seconds': 351.6}
+03:47:47 ENC {'rows': 296584, 'counts': [148292, 148292], 'share_rows_any_fractional': 0.370583038869258, 'share_cells_fractional_nominal': 0.0, 'share_cells_fractional_continuous': 0.19770340499375108, 'seconds': 291.4}
+03:48:23 XGBoost H 0.4053 0.3834 0.7969 tune=0s
+03:48:25 XGBoost I 0.4027 0.3995 0.789 tune=0s
+03:49:12 XGBoost J 0.4577 0.7096 0.8089 tune=45s
+03:49:58 XGBoost K 0.4514 0.7143 0.805 tune=44s
+03:50:01 LightGBM H 0.4235 0.3979 0.8068 tune=0s
+03:50:04 LightGBM I 0.4152 0.4083 0.7975 tune=0s
+03:51:35 LightGBM J 0.4566 0.6598 0.8053 tune=88s
+03:53:07 LightGBM K 0.4583 0.6817 0.805 tune=88s
+03:53:44 CatBoost H 0.3717 0.3037 0.8045 tune=0s
+03:54:22 CatBoost I 0.3764 0.3238 0.7975 tune=0s
+03:57:06 CatBoost J 0.4674 0.6227 0.8121 tune=157s
+03:59:57 CatBoost K 0.4598 0.6531 0.8063 tune=161s
+04:00:22 RandomForest H 0.4078 0.4293 0.7779 tune=0s
+04:00:47 RandomForest I 0.3854 0.3868 0.7716 tune=0s
+04:05:47 RandomForest J 0.4575 0.6048 0.8057 tune=247s
+04:09:53 RandomForest K 0.4507 0.7294 0.8047 tune=230s
+04:18:21 NC/ENC done
+04:28:05 fold 0 resampled 584
+04:32:14 fold 0 done
+04:41:59 fold 1 resampled 584
+04:46:14 fold 1 done
+04:55:57 fold 2 resampled 583
+05:00:09 fold 2 done
+05:09:52 fold 3 resampled 583
+05:14:07 fold 3 done
+05:23:51 fold 4 resampled 584
+05:28:04 fold 4 done
+05:28:04 ALL DONE
