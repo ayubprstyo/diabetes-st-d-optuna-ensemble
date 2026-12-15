@@ -5,7 +5,7 @@ import numpy as np, pandas as pd, itertools
 from sklearn.metrics import f1_score, recall_score
 from statsmodels.stats.contingency_tables import mcnemar
 from statsmodels.stats.multitest import multipletests
-P = np.load("repo/diabetes-st-d-optuna-ensemble/results/probs.npz"); y = P["y"]
+P = np.load("results/probs.npz"); y = P["y"]
 rng = np.random.default_rng(42); B = 2000; n = len(y); idx = rng.integers(0, n, (B, n))
 def f1v(yy, pp): 
     tp = (yy & pp).sum(1); fp = ((1 - yy) & pp).sum(1); fn = (yy & (1 - pp)).sum(1); return 2 * tp / (2 * tp + fp + fn)
@@ -24,5 +24,5 @@ for m in ["XGBoost", "LightGBM", "CatBoost", "RandomForest"]:
                          mcnemar_chi2=mc.statistic, p_mcnemar=mc.pvalue))
 R = pd.DataFrame(rows)
 R["p_boot_holm"] = multipletests(R.p_boot, method="holm")[1]; R["p_mcnemar_holm"] = multipletests(R.p_mcnemar, method="holm")[1]
-R.to_csv("rev/paired_tests.csv", index=False)
+R.to_csv("results/paired_tests.csv", index=False)
 pd.set_option("display.width", 250); print(R.round(4).to_string())
