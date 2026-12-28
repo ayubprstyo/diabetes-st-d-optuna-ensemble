@@ -1,0 +1,22 @@
+{
+ "n_clean": 229474,
+ "n_train": 183579,
+ "n_test": 45895,
+ "python": "3.13.18",
+ "versions": {
+  "sklearn": "1.8.0",
+  "imblearn": "0.14.2",
+  "xgboost": "3.2.0",
+  "lightgbm": "4.7.0",
+  "catboost": "1.2.10",
+  "optuna": "5.0.0",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2"
+ },
+ "st_rows": 306934,
+ "std_rows": 306032,
+ "self_returned_second": 29095,
+ "nn_at_distance0": 37256,
+ "nc_rows": 297498,
+ "enc_rows": 296584
+}

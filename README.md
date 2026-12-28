@@ -3,7 +3,7 @@
 Code and results for the manuscript
 
 > **Optimizing diabetes risk prediction using discrete-aware SMOTE-Tomek, Optuna, and ensemble learning on health survey data**
-> A. Prasetyo and F. Amalia. Submitted to *Jurnal Ilmiah Teknologi dan Rekayasa* (JITR), Universitas Gunadarma, 2026.
+> A. Prasetyo and F. Amalia. Accepted for publication in *Jurnal Ilmiah Teknologi dan Rekayasa* (JITR), Universitas Gunadarma, 2026 (manuscript ID 1080).
 
 ## Summary
 
@@ -106,4 +106,26 @@ gave F1 = 0.442 instead of 0.444 in the main experiment.
 ```bash
 python exp_revision.py --data diabetes_binary_health_indicators_BRFSS2015.csv --orig results --out results
 python paired_tests.py
+```
+
+## Copyediting (December 2026)
+
+At the editor's request during final copyediting, all configurations of Table 8 (B, D, F, G and H–K) were rerun
+together in one environment, and Table 7 was extended with confidence intervals, Holm-adjusted p-values and
+McNemar statistics. Code and outputs are in [`copyediting_rerun/`](copyediting_rerun/) (see its README):
+
+- `rerun_table8.py` – single-environment rerun of Table 8 with the same data, split, seeds, folds, search space and
+  budget; outputs `results_table8_rerun.csv`, `best_params_table8_rerun.json`, `probs_table8_rerun.npz`,
+  `info.json` (package versions, resampled row counts, tie diagnostics) and `log.txt`.
+- `fracstats.py` – share of non-integer values left by SMOTE-NC and SMOTE-ENC.
+- `paired_stats_table7.py` – 95% CIs of the cross-validated F1 differences, Holm adjustment per test family, and the
+  class split of discordant predictions.
+
+Small differences between environments (for example, ST-D yielded 305 994 training rows in the main experiment and
+306 032 in the Kaggle run and the rerun) arise because tied nearest neighbours in SMOTE and Tomek links can be
+returned in a different order. Relative to Tables 4–5, the rerun changed F1-scores by at most 0.005.
+
+```bash
+python copyediting_rerun/rerun_table8.py diabetes_binary_health_indicators_BRFSS2015.csv results/probs.npz
+python copyediting_rerun/paired_stats_table7.py   # run from the repository root
 ```

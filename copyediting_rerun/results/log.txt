@@ -1,0 +1,38 @@
+00:13:07 ST 306934 176
+00:15:59 ST-D 306032 172
+00:22:31 NC 297498 230
+00:25:54 ENC 296584 203
+00:26:27 folds ready
+00:26:29 XGBoost G 0.4419 0.6974 0.7953 tune=0s trials=0
+00:26:31 LightGBM G 0.4509 0.7361 0.8055 tune=0s trials=0
+00:26:59 CatBoost G 0.4441 0.6878 0.7962 tune=0s trials=0
+00:27:13 RandomForest G 0.4219 0.5122 0.7749 tune=0s trials=0
+00:27:15 XGBoost B 0.299 0.2036 0.8153 tune=0s trials=0
+00:27:17 LightGBM B 0.3232 0.2275 0.8177 tune=0s trials=0
+00:27:52 CatBoost B 0.2844 0.1911 0.8154 tune=0s trials=0
+00:28:10 RandomForest B 0.3527 0.2959 0.7802 tune=0s trials=0
+00:28:12 XGBoost H 0.4062 0.379 0.7983 tune=0s trials=0
+00:28:14 LightGBM H 0.4235 0.4009 0.8059 tune=0s trials=0
+00:28:42 CatBoost H 0.3681 0.3003 0.8051 tune=0s trials=0
+00:28:57 RandomForest H 0.4059 0.4283 0.7783 tune=0s trials=0
+00:28:59 XGBoost I 0.4027 0.3995 0.789 tune=0s trials=0
+00:29:01 LightGBM I 0.4152 0.4083 0.7975 tune=0s trials=0
+00:29:29 CatBoost I 0.3764 0.3238 0.7975 tune=0s trials=0
+00:29:46 RandomForest I 0.3854 0.3868 0.7716 tune=0s trials=0
+00:30:37 XGBoost D 0.4668 0.6162 0.8101 tune=48s trials=25
+00:32:00 LightGBM D 0.4608 0.5387 0.8068 tune=81s trials=25
+00:34:26 CatBoost D 0.4647 0.5289 0.8107 tune=138s trials=25
+00:38:41 RandomForest D 0.4606 0.6847 0.8069 tune=241s trials=25
+00:39:41 XGBoost F 0.455 0.746 0.8116 tune=53s trials=25
+00:41:05 LightGBM F 0.4537 0.7581 0.8132 tune=80s trials=25
+00:43:47 CatBoost F 0.4551 0.7581 0.8127 tune=148s trials=25
+00:46:24 RandomForest F 0.4569 0.7052 0.8094 tune=146s trials=25
+00:47:01 XGBoost J 0.4647 0.6549 0.8096 tune=34s trials=25
+00:48:10 LightGBM J 0.4606 0.6123 0.8064 tune=67s trials=25
+00:50:11 CatBoost J 0.4671 0.6334 0.8121 tune=114s trials=25
+00:52:36 RandomForest J 0.4597 0.6455 0.8057 tune=134s trials=25
+00:53:06 XGBoost K 0.4514 0.7143 0.805 tune=29s trials=25
+00:54:09 LightGBM K 0.4583 0.6817 0.805 tune=61s trials=25
+00:56:10 CatBoost K 0.4598 0.6531 0.8063 tune=114s trials=25
+00:58:48 RandomForest K 0.4507 0.7294 0.8047 tune=148s trials=25
+00:58:48 ALL DONE

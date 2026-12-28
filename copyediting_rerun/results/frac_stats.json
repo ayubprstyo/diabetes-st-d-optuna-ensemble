@@ -1,0 +1,22 @@
+{
+ "nc": {
+  "rows": 297498,
+  "counts": [
+   148749,
+   148749
+  ],
+  "share_rows_any_fractional": 0.3809907965767837,
+  "share_cells_fractional_nominal": 0.0,
+  "share_cells_fractional_continuous": 0.22018299282684253
+ },
+ "enc": {
+  "rows": 296584,
+  "counts": [
+   148292,
+   148292
+  ],
+  "share_rows_any_fractional": 0.370583038869258,
+  "share_cells_fractional_nominal": 0.0,
+  "share_cells_fractional_continuous": 0.19770340499375108
+ }
+}
